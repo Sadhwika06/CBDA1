@@ -128,4 +128,4 @@ Local Machine → Bastion Host → Private Windows Server
 ---
 
 ## YOUTUBE
-https://youtu.be/wyoio4pQKac
+https://youtu.be/zIgsnJEaXyo
